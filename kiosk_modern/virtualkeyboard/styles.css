@@ -1,0 +1,41 @@
+.virtualkeyboard {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 1740px !important;
+  max-width: 95vw !important;
+  height: auto !important;
+  margin: 16px auto 0 !important;
+  padding: 14px 16px !important;
+  border-radius: 22px !important;
+  background: rgba(255, 255, 255, 0.94) !important;
+  border: 2px solid rgba(56, 34, 104, 0.14) !important;
+  box-shadow: 0 14px 36px rgba(34, 24, 72, 0.14) !important;
+  box-sizing: border-box !important;
+}
+
+.virtKey, .virtKey2 {
+  background: #ffffff;
+  border: 1.5px solid rgba(56, 34, 104, 0.16);
+  box-shadow: 0 4px 10px rgba(34, 24, 72, 0.08);
+  color: #1E1B3A;
+}
+
+.virtKeydown, .virtKeyDown, .virtKey2down {
+  background: #382268;
+  border: 1.5px solid #382268;
+  box-shadow: 0 2px 6px rgba(34, 24, 72, 0.22);
+  color: #ffffff;
+}
+
+.virtKey2, .virtKey2down, .virtKey, .virtKeydown, .virtKeyDown {
+  width: 112px;
+  height: 82px;
+  cursor: pointer;
+  font-size: 28px;
+  font-weight: 600;
+  border-radius: 12px;
+  text-align: center;
+  vertical-align: middle;
+  user-select: none;
+}

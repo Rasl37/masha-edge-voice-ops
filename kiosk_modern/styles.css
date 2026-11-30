@@ -1,0 +1,273 @@
+.modern-topbar, .modern-nav-btn { box-sizing: border-box; }
+html { overflow: hidden; touch-action: none; }
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(145deg, #F5F7FC 0%, #ECEAF8 55%, #F6F1F8 100%) !important;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif !important;
+  color: #1E1B3A;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body, td, th {
+  font-size: 24px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #1E1B3A;
+}
+
+h1 {
+  color: #291852;
+  text-align: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  width: 54%;
+  margin: 26px auto 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.modern-topbar {
+  position: fixed;
+  top: 18px;
+  left: 28px;
+  right: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+  z-index: 9000;
+}
+
+.modern-nav-btn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1.5px solid rgba(56, 34, 104, 0.14);
+  box-shadow: 0 8px 20px rgba(34, 24, 72, 0.10);
+  color: #291852;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.modern-nav-btn:active { transform: scale(0.96); }
+.modern-nav-btn.home {
+  background: linear-gradient(135deg, #382268, #523396);
+  color: #fff;
+  border-color: transparent;
+}
+
+.videoImageClass, .videoImageClass2 {
+  border: 5px solid #F06E2D;
+  border-radius: 20px;
+  box-shadow: 0 14px 36px rgba(34, 24, 72, 0.16);
+}
+
+table.searchString {
+  border: 2px solid rgba(56, 34, 104, 0.18);
+  border-radius: 16px;
+  background: #fff;
+  padding: 6px 20px;
+  box-shadow: inset 0 2px 6px rgba(30, 27, 58, 0.05);
+}
+
+td.searchString {
+  height: 54px;
+  font-size: 36px;
+  border: none;
+  color: #1E1B3A;
+}
+
+.sendButton {
+  width: 280px;
+  height: 60px;
+  text-align: center;
+  border-radius: 16px;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(135deg, #F47A38, #DF521B);
+  box-shadow: 0 8px 20px rgba(223, 82, 27, 0.25);
+}
+
+.sendButtonDown {
+  width: 280px;
+  height: 56px;
+  text-align: center;
+  background: #382268;
+  border-radius: 16px;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+table.emailPanel, table.namePanel {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border: 2px solid rgba(56, 34, 104, 0.15) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 14px 36px rgba(34, 24, 72, 0.12);
+}
+
+table.emailPanel {
+  width: 1120px !important;
+  max-width: 92vw !important;
+  margin: 0 auto !important;
+  padding: 14px 28px 18px !important;
+}
+
+td.emailPanel {
+  color: #291852;
+  font-weight: 700;
+  vertical-align: middle;
+  text-align: center;
+  padding: 10px 12px 12px;
+}
+
+.errorBox {
+  padding: 36px 40px;
+  background: #291852;
+  border: 3px solid #F06E2D;
+  border-radius: 28px;
+  color: #ffffff;
+  vertical-align: middle;
+  text-align: center;
+  box-shadow: 0 16px 40px rgba(34, 24, 72, 0.28);
+}
+
+.messageBox {
+  padding: 36px 40px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 3px solid #F06E2D;
+  border-radius: 28px;
+  color: #1E1B3A;
+  vertical-align: middle;
+  text-align: center;
+  box-shadow: 0 16px 40px rgba(34, 24, 72, 0.18);
+}
+
+.pool {
+  border: 2px solid rgba(56, 34, 104, 0.14) !important;
+  border-radius: 24px !important;
+  background: rgba(255, 255, 255, 0.72) !important;
+  box-shadow: 0 12px 32px rgba(34, 24, 72, 0.08) !important;
+}
+
+table.namePanel {
+  width: 1120px !important;
+  max-width: 92vw !important;
+  margin: 0 auto !important;
+  padding: 12px 24px 18px !important;
+}
+
+td.namePanel {
+  padding: 12px 24px 10px !important;
+  font-size: 24px !important;
+  font-weight: 700 !important;
+  color: #291852 !important;
+}
+
+.virtualkeyboard {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  width: 1740px !important;
+  max-width: 95vw !important;
+  height: auto !important;
+  margin: 16px auto 0 !important;
+  padding: 14px 16px !important;
+  border-radius: 22px !important;
+  background: rgba(255, 255, 255, 0.94) !important;
+  border: 2px solid rgba(56, 34, 104, 0.14) !important;
+  box-shadow: 0 14px 36px rgba(34, 24, 72, 0.14) !important;
+  box-sizing: border-box !important;
+}
+
+img.masha-wait-trigger {
+  position: fixed !important;
+  left: -9999px !important;
+  top: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.masha-wait-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  background: rgba(15, 23, 42, 0.42);
+  backdrop-filter: blur(5px);
+  align-items: center;
+  justify-content: center;
+}
+
+img.masha-wait-trigger:not([style*="none"]) + .masha-wait-overlay {
+  display: flex;
+}
+
+.masha-wait-card {
+  background: rgba(255, 255, 255, 0.96);
+  border: 2px solid rgba(56, 34, 104, 0.14);
+  border-radius: 26px;
+  padding: 34px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  box-shadow: 0 20px 56px rgba(20, 16, 48, 0.28);
+}
+
+.masha-wait-spinner {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 6px solid rgba(56, 34, 104, 0.14);
+  border-top-color: #F06E2D;
+  border-right-color: #523396;
+  animation: mashaWaitSpin 0.85s linear infinite;
+}
+
+.masha-wait-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #291852;
+}
+
+@keyframes mashaWaitSpin {
+  to { transform: rotate(360deg); }
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  padding: 20px;
+  justify-items: center;
+  align-items: center;
+}
+
+.gallery-tile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#masha-del-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000001;
+  background: rgba(2, 6, 23, 0.78);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
